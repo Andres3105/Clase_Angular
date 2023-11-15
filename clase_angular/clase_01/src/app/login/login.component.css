@@ -1,0 +1,33 @@
+body{
+  background-image: url(https://img.freepik.com/vector-gratis/fondo-oscuro-poli_1048-7971.jpg?size=626&ext=jpg&ga=GA1.1.1880011253.1699920000&semt=ais);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 120px;
+}
+form {
+    max-width: 400px; /* Ancho máximo del formulario */
+    margin: 0 auto; /* Centrar el formulario horizontalmente */
+    padding: 20px; /* Espaciado interno */
+    border: 1px solid #ccc; /* Borde */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra */
+  }
+
+  /* Estilos para los elementos del formulario si es necesario */
+  .form-label {
+    font-weight: bold; /* Texto en negrita */
+  }
+
+  .form-control {
+    margin-bottom: 15px; /* Espaciado entre campos */
+  }
+
+  .btn-primary {
+    width: 100%; /* Botón ocupa todo el ancho */
+  }
+  .registrar-usuario{
+    margin-top: 15px; /* Espaciado entre campos */
+    margin-bottom: -15px;
+  }
