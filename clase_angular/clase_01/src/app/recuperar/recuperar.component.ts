@@ -10,6 +10,7 @@ export class RecuperarComponent {
   usuarios = JSON.parse(localStorage.getItem("listaUsuarios") || "[]")
   usuario: String = '';
   password: String = '';
+  password2: String = '';
 
 
   comprobarUsuarioExistente(){
