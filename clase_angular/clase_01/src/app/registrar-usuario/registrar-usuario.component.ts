@@ -12,15 +12,6 @@ export class RegistrarUsuarioComponent {
   password: String = '';
   router: any;
 
-  comprobarUsuarioExistente(){
-    for (let i = 0; i < this.usuarios.length; i++) {
-      if (this.usuarios[i].usuario === this.usuario  && this.usuarios[i].password === this.password) {
-        return true
-      }
-    }
-    return false
-  }
-
   OnSubmit() {
     // Registrar el nuevo usuario
     this.usuarios.push({
