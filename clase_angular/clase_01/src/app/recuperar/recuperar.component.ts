@@ -7,13 +7,13 @@ import { Router } from '@angular/router';
   styleUrls: ['./recuperar.component.css']
 })
 export class RecuperarComponent {
-  usuarios: any[] = JSON.parse(localStorage.getItem("listaUsuarios") || "[]");
+  usuarios: { usuario: string; password: string }[] = [];
   usuario: string = '';
   nuevaPassword: string = '';
   password2: string = '';
   
   cambiarContraseña() {
-    const usuarioIndex = this.usuarios.findIndex((usr: any) => usr.usuario === this.usuario);
+    const usuarioIndex = this.usuarios.findIndex((usr) => usr.usuario === this.usuario);
     if (usuarioIndex !== -1) {
       this.usuarios[usuarioIndex].password = this.nuevaPassword;
       localStorage.setItem("listaUsuarios", JSON.stringify(this.usuarios));
@@ -22,12 +22,16 @@ export class RecuperarComponent {
     return false;
   }
 
-  constructor(private router: Router) {}
+  constructor(private router: Router) {
+    const storedUsuarios = localStorage.getItem('listaUsuarios');
+    if (storedUsuarios) {
+      this.usuarios = JSON.parse(storedUsuarios) as { usuario: string; password: string }[];
+    }
+  }
 
   OnSubmit() {
     console.log('Usuarios:', this.usuarios);
     console.log('Correo:', this.usuario); 
-    console.log('Usuarios:', this.usuarios.map(usr => usr.usuario));
     if (this.nuevaPassword === this.password2) {
       if (this.cambiarContraseña()) {
         alert('Contraseña cambiada exitosamente');
