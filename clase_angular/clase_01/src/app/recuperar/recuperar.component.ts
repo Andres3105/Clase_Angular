@@ -1,24 +1,19 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 
-interface Usuario {
-  correo: string;
-  password: string;
-}
-
 @Component({
   selector: 'app-recuperar',
   templateUrl: './recuperar.component.html',
   styleUrls: ['./recuperar.component.css']
 })
 export class RecuperarComponent {
-  usuarios: Usuario[] = JSON.parse(localStorage.getItem("listaUsuarios") || "[]");
-  correo: string = '';
+  usuarios: any[] = JSON.parse(localStorage.getItem("listaUsuarios") || "[]");
+  usuario: string = '';
   nuevaPassword: string = '';
   password2: string = '';
-
+  
   cambiarContraseña() {
-    const usuarioIndex = this.usuarios.findIndex((usuario: Usuario) => usuario.correo === this.correo);
+    const usuarioIndex = this.usuarios.findIndex((usr: any) => usr.usuario === this.usuario);
     if (usuarioIndex !== -1) {
       this.usuarios[usuarioIndex].password = this.nuevaPassword;
       localStorage.setItem("listaUsuarios", JSON.stringify(this.usuarios));
@@ -31,7 +26,8 @@ export class RecuperarComponent {
 
   OnSubmit() {
     console.log('Usuarios:', this.usuarios);
-    console.log('Correo:', this.correo); 
+    console.log('Correo:', this.usuario); 
+    console.log('Usuarios:', this.usuarios.map(usr => usr.usuario));
     if (this.nuevaPassword === this.password2) {
       if (this.cambiarContraseña()) {
         alert('Contraseña cambiada exitosamente');
