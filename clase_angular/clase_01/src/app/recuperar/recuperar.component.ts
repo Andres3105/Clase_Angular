@@ -35,7 +35,7 @@ export class RecuperarComponent {
     if (this.nuevaPassword === this.password2) {
       if (this.cambiarContraseña()) {
         alert('Contraseña cambiada exitosamente');
-        this.router.navigate(['login']);
+        this.router.navigate(['']);
       } else {
         alert('No se encontró el correo electrónico');
       }

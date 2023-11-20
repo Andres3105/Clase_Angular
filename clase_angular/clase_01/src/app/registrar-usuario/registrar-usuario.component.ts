@@ -35,7 +35,7 @@ export class RegistrarUsuarioComponent {
       localStorage.setItem('listaUsuarios', JSON.stringify(this.usuarios));
 
       alert('Usuario Registrado');
-      this.router.navigate(['login']);
+      this.router.navigate(['']);
     } else {
       alert('Usuario ya existe');
     }
