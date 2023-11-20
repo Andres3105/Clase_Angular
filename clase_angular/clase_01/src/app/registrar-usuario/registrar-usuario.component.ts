@@ -7,20 +7,33 @@ import { Router } from '@angular/router';
   styleUrls: ['./registrar-usuario.component.css']
 })
 export class RegistrarUsuarioComponent {
-  usuarios = JSON.parse(localStorage.getItem("listaUsuarios") || "[]")
-  usuario: String = '';
-  password: String = '';
-  router: any;
+  usuarios: { usuario: string; password: string }[] = [];
+  usuario: string = '';
+  password: string = '';
+
+  constructor(private router: Router) {
+    const storedUsuarios = localStorage.getItem('listaUsuarios');
+    if (storedUsuarios) {
+      this.usuarios = JSON.parse(storedUsuarios);
+    }
+  }
 
   OnSubmit() {
-    // Registrar el nuevo usuario
-    this.usuarios.push({
-      usuario: this.usuario,
-      password: this.password
-    });
+    if (this.usuario.trim() === '' || this.password.trim() === '') {
+      alert('Por favor, completa todos los campos.');
+      return; // Detener el proceso si algún campo está vacío
+    }
   
-    // Verificar si el usuario existe después del registro
-    if (!this.agregarUsuario()) {
+    // Verificar si el usuario ya existe antes de agregarlo
+    if (!this.usuarioExistente()) {
+      this.usuarios.push({
+        usuario: this.usuario,
+        password: this.password
+      });
+  
+      // Actualizar el almacenamiento local con la lista actualizada de usuarios
+      localStorage.setItem('listaUsuarios', JSON.stringify(this.usuarios));
+
       alert('Usuario Registrado');
       this.router.navigate(['login']);
     } else {
@@ -28,20 +41,8 @@ export class RegistrarUsuarioComponent {
     }
   }
   
-  agregarUsuario(): Boolean {
+  usuarioExistente(): boolean {
     // Verificar si el usuario ya existe en el array de usuarios
-    for (let i = 0; i < this.usuarios.length; i++) {
-      if (this.usuarios[i].password === this.password) {
-        return true;
-      }
-    }
-  
-    // Si el usuario no existe, se agrega al array de usuarios
-    this.usuarios.push({
-      usuario: this.usuario,
-      password: this.password
-    });
-  
-    return false;
-  }
+    return this.usuarios.some((user) => user.usuario === this.usuario);
+  }  
 }

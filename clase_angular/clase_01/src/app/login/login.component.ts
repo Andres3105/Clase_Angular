@@ -20,14 +20,14 @@ export class LoginComponent {
   password: String = '';
 
 
-  comprobarUsuarioExistente(){
-    for (let i = 0; i < this.usuarios.length; i++) {
-      if (this.usuarios[i].usuario === this.usuario  && this.usuarios[i].password === this.password) {
-        return true
-      }
+comprobarUsuarioExistente(){
+  for (let i = 0; i < this.usuarios.length; i++) {
+    if (this.usuarios[i].usuario === this.usuario  && this.usuarios[i].password === this.password) {
+      return true
     }
-    return false
   }
+  return false
+}
 
  constructor(private router:Router){
  }
