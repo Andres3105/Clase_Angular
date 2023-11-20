@@ -1,0 +1,17 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+html{
+    max-height: 100vh;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-height: 100vh;
+    background-image: url(https://p4.wallpaperbetter.com/wallpaper/1014/464/849/ash-ketchum-pikachu-pokemon-artwork-wallpaper-preview.jpg);
+    background-size: cover;
+}
