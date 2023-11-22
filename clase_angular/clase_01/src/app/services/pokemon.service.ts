@@ -5,5 +5,7 @@ import { Injectable } from '@angular/core';
 })
 export class PokemonService {
 
+  baseUrl = "https://pokeapi.co/api/v2/"
+
   constructor() { }
 }
