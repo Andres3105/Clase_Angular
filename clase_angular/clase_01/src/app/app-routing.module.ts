@@ -13,7 +13,9 @@ const routes: Routes = [
   {path: "recuperar", component: RecuperarComponent},
   {path: "dashboard", component: DashboardComponent},
   {path: "home", component: PokeTableComponent},
-  {path: "pokeDetail/:id", component: PokeDetailComponent}
+  {path: "pokeDetail/:id", component: PokeDetailComponent},
+  {path: "", pathMatch:"full", redirectTo: "home"},
+  {path: "**", pathMatch:"full", redirectTo: "home"}
 ];
 
 @NgModule({
