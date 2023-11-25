@@ -37,7 +37,7 @@ comprobarUsuarioExistente(){
 OnSubmit(){
   if (this.comprobarUsuarioExistente()) {
     alert('Crendeciales Correctas')
-    this.router.navigate(['dashboard']);
+    this.router.navigate(['home']);
   }else{
     alert('Credenciales Incorrectas')
   }
