@@ -1,3 +1,4 @@
+import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 
 @Injectable({
@@ -5,7 +6,11 @@ import { Injectable } from '@angular/core';
 })
 export class PokemonService {
 
-  baseUrl = "https://pokeapi.co/api/v2/"
+  baseUrl = "https://pokeapi.co/api/v2"
 
-  constructor() { }
+  constructor(private http: HttpClient) { }
+
+  getPokemons(){
+    return this.http.get<any>(`${this.baseUrl}/pokemon`)
+  }
 }

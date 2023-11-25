@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { PokemonService } from 'src/app/services/pokemon.service';
 
 @Component({
   selector: 'app-poke-table',
@@ -6,5 +7,21 @@ import { Component } from '@angular/core';
   styleUrls: ['./poke-table.component.css']
 })
 export class PokeTableComponent {
+  constructor(private pokeService: PokemonService){}
 
+  ngOnInit(): void {
+    this.getPokemons()
+  }
+
+  getPokemons(){
+    this.pokeService.getPokemons().subscribe(
+      res =>{
+        console.log(res);
+        
+      },
+      err =>{
+        
+      }
+    );
+  }
 }
