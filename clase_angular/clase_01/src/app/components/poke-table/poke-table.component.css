@@ -28,6 +28,10 @@ table{
 }
 
 /* Estilo para la primera letra en mayúscula */
-.first-letter-uppercase:first-letter {
+.letra:first-letter {
     text-transform: uppercase;
+}
+
+.mat-row:hover{
+    box-shadow: inset 0 0 0 100px yellow;
 }
