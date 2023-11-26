@@ -25,7 +25,7 @@ export class PokeTableComponent {
 
   getPokemons() {
     const requests = [];
-    for (let i = 1; i <= 1292; i++) {
+    for (let i = 1; i <= 150; i++) {
       requests.push(this.pokeService.getPokemons(i));
     }
 
