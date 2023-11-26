@@ -19,10 +19,15 @@ table{
 /* Estilo para filas pares */
 .even-row {
     background-color: red;
+    color: white;
 }
-  
-  /* Estilo para filas impares */
+
+/* Estilo para filas impares */
 .odd-row {
     background-color: white;
 }
-  
+
+/* Estilo para la primera letra en mayúscula */
+.first-letter-uppercase:first-letter {
+    text-transform: uppercase;
+}
