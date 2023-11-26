@@ -1,0 +1,28 @@
+.container{
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+}
+table{
+    min-width: 80%;
+    margin: auto;
+    text-align: center;
+}
+  
+.mat-header-cell {
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Estilo para filas pares */
+.even-row {
+    background-color: red;
+}
+  
+  /* Estilo para filas impares */
+.odd-row {
+    background-color: white;
+}
+  
