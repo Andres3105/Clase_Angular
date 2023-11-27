@@ -8,7 +8,7 @@ import { Component, Output, EventEmitter } from '@angular/core';
 export class SidebarComponent {
   @Output() typeSelected = new EventEmitter<string>();
 
-  pokemonTypes: string[] = ['grass', 'Aire', 'Fuego', 'Electrico']; // Amplía la lista según los tipos disponibles
+  pokemonTypes: string[] = ['normal', 'fire', 'water', 'grass', 'electric', 'ice', 'fighting', 'poison', 'ground', 'flying', 'psychic', 'bug', 'ghost', 'rock', 'dragon', 'fairy']; // Amplía la lista según los tipos disponibles
 
   constructor() {}
 
