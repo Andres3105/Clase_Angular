@@ -37,27 +37,31 @@ table{
     text-align: center;
 }
 
-/* .even-row:hover, .odd-row:hover {
-    cursor: pointer;
-    box-shadow: inset 10 10 10 10px yellow;
-} */
-
 /* Ancho del paginador */
 ::ng-deep .mat-paginator {
     width: 80%;
     margin: auto;
 }
   
-  /* Efecto hover en filas */
-::ng-deep .even-row:hover, .odd-row:hover {
+/* Efecto de borde al pasar el mouse sobre filas */
+.even-row:hover, .odd-row:hover {
     cursor: pointer;
-    box-shadow: inset 0 0 0 5px yellow;
+    box-shadow: inset 10 10 10 10px yellow;
+}
+  /* Estilos del filtro al pasar el mouse */
+  .mat-form.field:hover {
+    background-color: black;
+    color: white;
+  }
+  /* Estilos de los elementos internos del filtro al pasar el mouse */
+.mat-form.field:hover .mat-form-field-label,
+.mat-form.field:hover .mat-form-field-underline,
+.mat-form.field:hover .mat-form-field-ripple,
+.mat-form.field:hover input {
+  color: white !important;
 }
 
-.mat-form-field {
-    font-size: 20px;
-    width: 20%;
-    margin-bottom: 5px;
-    padding: 10px;
-    background-color: black;
+/* Estilos adicionales del borde inferior del filtro al pasar el mouse */
+.mat-form.field:hover .mat-form-field-underline:after {
+  background-color: white !important;
 }
