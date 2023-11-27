@@ -6,5 +6,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./poke-detail.component.css']
 })
 export class PokeDetailComponent {
-
+   
 }

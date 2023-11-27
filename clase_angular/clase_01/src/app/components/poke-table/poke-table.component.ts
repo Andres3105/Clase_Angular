@@ -1,8 +1,10 @@
+
 import { Component, ElementRef, ViewChild } from '@angular/core';
 import { MatPaginator } from '@angular/material/paginator';
 import { MatTableDataSource } from '@angular/material/table';
 import { PokemonService } from 'src/app/services/pokemon.service';
 import { forkJoin } from 'rxjs';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-poke-table',
@@ -17,7 +19,7 @@ export class PokeTableComponent {
   @ViewChild(MatPaginator, { static: true })
   paginator!: MatPaginator;
 
-  constructor(private pokeService: PokemonService) {}
+  constructor(private pokeService: PokemonService, private router: Router) {}
 
   ngOnInit(): void {
     this.getPokemons();
@@ -55,6 +57,7 @@ export class PokeTableComponent {
   }
 
   getRow(row: any){
-    console.log("Pokemon Seleccionado", row);
+    console.log(row);
+    this.router.navigateByUrl(`pokeDetail/${row.position}`);
   }
 }
