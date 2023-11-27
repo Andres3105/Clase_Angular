@@ -2,7 +2,8 @@
     width: 300px;
     margin: auto;
     margin-top: 20px;
-    background-color: red;
+    background-color: #eb0f0f;
+    border-radius: 15px;
 }
 
 .header-image{
@@ -22,13 +23,4 @@
 
 .mat-card-subtitle{
     color: black;
-}
-
-.mat-chip-listbox{
-    background-color: black;
-    justify-content: space-around;
-}
-
-.mat-chip{
-    background-color: black;
 }
