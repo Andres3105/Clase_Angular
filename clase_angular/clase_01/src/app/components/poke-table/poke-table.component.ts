@@ -53,4 +53,8 @@ export class PokeTableComponent {
       this.dataSource.paginator.firstPage();
     }
   }
+
+  getRow(row: any){
+    console.log("Pokemon Seleccionado", row);
+  }
 }

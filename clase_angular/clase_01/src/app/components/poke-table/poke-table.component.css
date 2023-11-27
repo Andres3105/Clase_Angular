@@ -44,24 +44,30 @@ table{
 }
   
 /* Efecto de borde al pasar el mouse sobre filas */
-.even-row:hover, .odd-row:hover {
+.letra:hover {
     cursor: pointer;
-    box-shadow: inset 10 10 10 10px yellow;
-}
-  /* Estilos del filtro al pasar el mouse */
-  .mat-form.field:hover {
-    background-color: black;
-    color: white;
-  }
-  /* Estilos de los elementos internos del filtro al pasar el mouse */
-.mat-form.field:hover .mat-form-field-label,
-.mat-form.field:hover .mat-form-field-underline,
-.mat-form.field:hover .mat-form-field-ripple,
-.mat-form.field:hover input {
-  color: white !important;
+    box-shadow: inset 0 0 0 5px yellow;
 }
 
-/* Estilos adicionales del borde inferior del filtro al pasar el mouse */
-.mat-form.field:hover .mat-form-field-underline:after {
-  background-color: white !important;
+.mat-form.field{
+    font-size: 13px;
+    width: 20%;
+    margin-bottom: 5px;
+    padding: 10px;
+}
+
+::ng-deep.mat-form-field-label{
+    color: white !important;
+}
+
+::ng-deep.mat-form-field-underline{
+    background-color: white !important;
+}
+
+::ng-deep.mat-form-field-ripple{
+    background-color: white !important;
+}
+
+input{
+    color: white !important;
 }
