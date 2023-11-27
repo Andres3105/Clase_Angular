@@ -39,9 +39,17 @@ table{
 
 /* Ancho del paginador */
 ::ng-deep .mat-paginator {
-    width: 80%;
+    width: 100%;
     margin: auto;
 }
+
+.paginator-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
   
 /* Efecto de borde al pasar el mouse sobre filas */
 .letra:hover {
