@@ -18,6 +18,8 @@ export class PokeTableComponent {
 
   @ViewChild(MatPaginator, { static: true })
   paginator!: MatPaginator;
+  filteredPokemonList: any;
+  pokemonList: any;
 
   constructor(private pokeService: PokemonService, private router: Router) {}
 
