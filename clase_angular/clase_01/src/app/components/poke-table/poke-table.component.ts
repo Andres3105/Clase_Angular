@@ -85,5 +85,11 @@ export class PokeTableComponent {
     this.dataSource = new MatTableDataSource<any>(filteredPokemon);
     this.dataSource.paginator = this.paginator;
     console.log('Pokémon encontrados:', filteredPokemon.length);
-  }  
+  }
+
+  resetFilter() {
+    this.dataSource = new MatTableDataSource<any>(this.allPokemonData);
+    this.dataSource.paginator = this.paginator;
+    this.currentFilterType = null; // Restablecer el tipo de filtro actual
+  }
 }
