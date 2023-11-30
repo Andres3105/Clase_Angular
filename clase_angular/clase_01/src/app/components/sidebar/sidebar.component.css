@@ -1,45 +1,50 @@
+/* Estilos mejorados */
 .sidebar {
   width: 200px;
   height: 100%;
-  background-color: #f0f0f0;
+  background-color: #c02424;
   float: left;
   padding: 20px;
   box-sizing: border-box;
-  border-right: 1px solid #ccc;
+  border-right: 1px solid #353030;
+  overflow-y: auto;
+  border-radius: 15px;
 }
 
 .pokemon-types {
   display: flex;
   flex-direction: column;
+  gap: 8px;
 }
 
 .type-button {
-  margin-bottom: 8px;
   padding: 8px 12px;
   border: none;
-  border-radius: 4px;
+  border-radius: 6px; /* Bordes redondeados */
   cursor: pointer;
   background-color: #e0e0e0;
-  transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease; /* Transición de colores */
+  width: 100%;
+  text-align: center;
 }
 
 .type-button:hover {
-  background-color: #d0d0d0;
+  background-color: #7c1919; /* Cambio de color al pasar el cursor */
+  color: #fff; /* Cambio de color del texto */
 }
 
 /* Estilos para dispositivos más pequeños */
 @media screen and (max-width: 768px) {
   .sidebar {
-    width: 100%; /* Ocupará todo el ancho en dispositivos pequeños */
-    height: auto; /* Altura automática */
-    float: none; /* Elimina el float */
-    border-right: none; /* Elimina el borde derecho */
-    border-bottom: 1px solid #ccc; /* Agrega un borde inferior */
-    padding: 10px; /* Ajusta el padding para espaciar mejor en dispositivos pequeños */
+    width: 100%;
+    height: auto;
+    float: none;
+    border-right: none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
   }
 
   .type-button {
-    width: 100%; /* Los botones ocuparán todo el ancho disponible */
-    text-align: center; /* Centra el texto */
+    text-align: center;
   }
 }

@@ -65,5 +65,16 @@ table{
 }
 
 .volver{
+    background-color: #c02424; /* Color de fondo */
+    color: white; /* Color del texto */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
     cursor: pointer;
+    width: 80px;
+    margin-left: 35px;
+}
+
+/* Estilos al pasar el cursor por encima del botón */
+.volver:hover {
+    background-color: #7c1919; /* Cambio de color de fondo al pasar el cursor */
 }
