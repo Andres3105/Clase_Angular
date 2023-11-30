@@ -20,17 +20,17 @@
 .type-button {
   padding: 8px 12px;
   border: none;
-  border-radius: 6px; /* Bordes redondeados */
+  border-radius: 6px; 
   cursor: pointer;
   background-color: #e0e0e0;
-  transition: background-color 0.3s ease, color 0.3s ease; /* Transición de colores */
+  transition: background-color 0.3s ease, color 0.3s ease;
   width: 100%;
   text-align: center;
 }
 
 .type-button:hover {
-  background-color: #7c1919; /* Cambio de color al pasar el cursor */
-  color: #fff; /* Cambio de color del texto */
+  background-color: #7c1919; 
+  color: #fff; 
 }
 
 /* Estilos para dispositivos más pequeños */
