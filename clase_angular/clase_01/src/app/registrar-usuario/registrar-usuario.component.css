@@ -1,4 +1,66 @@
-body{
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
     background-image: url(https://images3.alphacoders.com/686/686169.jpg);
     background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.contenedor {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    padding: 40px;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+}
+.contenedor h2 {
+    margin: 0 0 30px;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+}
+.mb-3 {
+    position: relative;
+}
+.mb-3 i {
+    top: 50%;
+    transform: translateY(-50%);
+    left: 10px;
+    color: #6c757d;
+}
+label{
+    color: white;
+}
+input[type="email"],
+input[type="password"] {
+    padding-left: 25px;
+}
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+a {
+    text-align: center;
+    margin-top: 10px;
+    color: #007bff;
+}
+button {
+    margin-top: 20px;
+    width: 100%;
+}
+p {
+    text-align: center;
+    margin-top: 10px;
 }
