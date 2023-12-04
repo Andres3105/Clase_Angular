@@ -16,4 +16,8 @@ export class HeaderComponent {
   home(){
     this.router.navigateByUrl("/home")
   }
+
+  logout(){
+    this.router.navigateByUrl("")
+  }
 }
