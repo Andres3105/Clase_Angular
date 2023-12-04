@@ -28,6 +28,10 @@
   text-align: center;
 }
 
+.type-button::first-letter{
+  text-transform: uppercase;
+}
+
 .type-button:hover {
   background-color: #7c1919; 
   color: #fff; 

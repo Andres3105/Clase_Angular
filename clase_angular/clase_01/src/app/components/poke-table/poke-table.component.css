@@ -19,7 +19,7 @@ table{
 
 /* Estilo para filas pares */
 .even-row {
-    background-color: red;
+    background-color: #c02424;
     color: white;
 }
 
