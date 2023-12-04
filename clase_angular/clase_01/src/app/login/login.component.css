@@ -54,8 +54,11 @@ input[type="checkbox"] {
 a {
     text-align: center;
     margin-top: 10px;
-    color: #97c8fd;
+    color: rgb(32, 217, 223);
     text-decoration: none;
+}
+a:hover{
+    color: rgb(4, 134, 255);
 }
 button {
     margin-top: 20px;
