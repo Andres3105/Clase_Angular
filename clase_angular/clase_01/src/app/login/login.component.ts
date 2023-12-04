@@ -19,8 +19,13 @@ export class LoginComponent {
   usuario: String = '';
   password: String = '';
 
+ constructor(private router:Router){
+ }
+ 
+ ngOnInit(): void{
+ }
 
-comprobarUsuarioExistente(){
+ comprobarUsuarioExistente(){
   for (let i = 0; i < this.usuarios.length; i++) {
     if (this.usuarios[i].usuario === this.usuario  && this.usuarios[i].password === this.password) {
       return true
@@ -28,11 +33,6 @@ comprobarUsuarioExistente(){
   }
   return false
 }
-
- constructor(private router:Router){
- }
- ngOnInit(): void{
- }
 
 OnSubmit(){
   if (this.comprobarUsuarioExistente()) {
