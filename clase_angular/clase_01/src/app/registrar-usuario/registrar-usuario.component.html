@@ -4,10 +4,12 @@
     <div class="contenedor">
         <form (ngSubmit)="OnSubmit()">
           <div class="mb-3">
+            <i class="bi bi-envelope"></i>
             <label for="exampleInputEmail1" class="form-label">Correo</label>
             <input type="email" [(ngModel)]="usuario" name="usuario" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
           </div>
           <div class="mb-3">
+            <i class="bi bi-lock"></i>
             <label for="exampleInputPassword1" class="form-label">Contraseña</label>
             <input type="password" [(ngModel)]="password" name="password" class="form-control" id="exampleInputPassword1">
           </div>
