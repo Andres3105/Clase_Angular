@@ -2,7 +2,7 @@
     width: 300px;
     margin: auto;
     margin-top: 20px;
-    background-color: #eb0f0f;
+    background-color: #c02424;
     border-radius: 15px;
 }
 
@@ -23,4 +23,4 @@
 
 .mat-card-subtitle{
     color: black;
-}
+}   
