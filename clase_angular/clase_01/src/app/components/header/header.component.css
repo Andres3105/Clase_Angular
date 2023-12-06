@@ -3,8 +3,20 @@
     justify-content: space-between;
 }
 
-img{
+.home{
     cursor: pointer;
+}
+
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.icono{
+    width: 150px;
+    height: 50px;
 }
 
 i{
