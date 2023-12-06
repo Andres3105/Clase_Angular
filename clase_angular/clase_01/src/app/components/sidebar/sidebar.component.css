@@ -44,16 +44,20 @@ h3 {
 
 /* Estilos para dispositivos más pequeños */
 @media screen and (max-width: 768px) {
-  .sidebar {
-    width: 100%;
-    height: auto;
-    float: none;
-    border-right: none;
-    border-bottom: 1px solid #ccc;
-    padding: 10px;
+  .sidebar{
+    width: 25%;
+  }
+  h3{
+    text-align: center;
+  }
+  .pokemon-types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
   }
 
   .type-button {
-    text-align: center;
+    flex-basis: calc(33.33% - 20px); /* Ajusta el ancho de los botones */
+    margin-bottom: 2.3px;
   }
 }
