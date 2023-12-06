@@ -98,3 +98,10 @@ table{
         padding: auto;
     }
 }
+
+@media screen and (max-width: 480px) {
+    .sidebar{
+        width: 50%;
+        padding: auto;
+    }
+}
