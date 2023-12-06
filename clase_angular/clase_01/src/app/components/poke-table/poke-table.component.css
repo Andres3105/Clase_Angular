@@ -1,11 +1,28 @@
+.contenedor{
+    display: flex;
+}
+
+.sidebar{
+    width: 200px;
+}
+
+.content {
+    flex: 1; /* Para que ocupe todo el espacio restante */
+    padding: 20px; /* Ajusta el espaciado según sea necesario */
+}  
+
 .container{
     width: 100%;
     margin-top: 20px;
     text-align: center;
 }
 
+.siderbar{
+    width: 200px;
+}
+
 table{
-    min-width: 80%;
+    min-width: 100%;
     margin: auto;
     text-align: center;
 }
@@ -44,7 +61,7 @@ table{
 }
 
 .paginator-container {
-    width: 80%;
+    width: 100%;
     margin: auto;
     display: flex;
     justify-content: center;
