@@ -3,22 +3,19 @@
 }
 
 .sidebar{
-    width: 200px;
+    width: 25%;
+    padding: 15px;
 }
 
 .content {
-    flex: 1; /* Para que ocupe todo el espacio restante */
-    padding: 20px; /* Ajusta el espaciado según sea necesario */
+    flex: 1; 
+    padding: 20px;
 }  
+
 
 .container{
     width: 100%;
-    margin-top: 20px;
     text-align: center;
-}
-
-.siderbar{
-    width: 200px;
 }
 
 table{
@@ -76,7 +73,7 @@ table{
 
 .mat-form.field{
     font-size: 13px;
-    width: 20%;
+    width: 25%;
     margin-bottom: 5px;
     padding: 10px;
 }
@@ -93,4 +90,11 @@ table{
 
 .volver:hover {
     background-color: #7c1919; 
+}  
+
+@media screen and (max-width: 768px) {
+    .sidebar{
+        width: 95%;
+        padding: auto;
+    }
 }
